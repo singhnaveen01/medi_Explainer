@@ -8,4 +8,4 @@ font = "sans serif"
 [server]
 maxUploadSize = 50
 enableCORS = false
-fileWatcherType="none"
+
